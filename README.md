@@ -3,16 +3,17 @@
 
 ## 💫 About Me
 
-<div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;">
-  <div style="flex: 1; min-width: 250px;">
-    <p>
-      A full-stack web developer who loves creating modern, high-quality web applications  
-      that blend functionality with beautiful, user-focused design.
-    </p>
-  </div>
-  <img src="https://github.com/user-attachments/assets/7a982847-9518-42a3-a37e-6cf22e998dbc" alt="me" width="300" height="300" style="border-radius: 10px; margin-left: 20px;">
-</div>
+<img align="right" width="300" src="https://github.com/user-attachments/assets/7a982847-9518-42a3-a37e-6cf22e998dbc" alt="me">
 
+Hi there 👋  
+<br><br>
+I’m **Mohamed**, a **21-year-old full-stack web developer** with over **4 years of hands-on experience** in building modern, high-performance web applications.  
+<br>
+I specialize in creating **beautiful, user-focused interfaces** that seamlessly connect with robust backend systems. My passion lies in combining functionality and design — crafting experiences that not only work perfectly but also *feel right*.  
+<br>
+I’m constantly exploring new technologies, improving my workflow, and refining every small detail of my projects because I believe **great design lives in the details**.  
+<br>
+Whether it’s frontend creativity or backend architecture, I love bringing ideas to life through clean code and thoughtful design.
 
 
 ---
