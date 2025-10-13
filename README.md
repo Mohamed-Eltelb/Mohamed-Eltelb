@@ -2,16 +2,15 @@
 
 ## 💫 About Me
 
-I’m a passionate full-stack web developer focused on building modern, high-quality applications that combine powerful backend logic with stunning UI/UX design.  
-Currently, I’m working on projects like **Trinity Offline Activation** and **Do3a2**, both reflecting my dedication to creating seamless digital experiences with elegant interfaces and efficient systems.  
-I enjoy working with technologies like **React**, **Angular**, **Node.js**, **PHP**, and **Laravel**, and I’m constantly learning new tools such as **Next.js**, **TypeScript**, and **Prisma** to enhance my development stack.  
-I’m always open to collaborating on creative web projects, integrating APIs, optimizing performance, or designing scalable backend architectures.  
-Beyond coding, I have a deep passion for visual perfection — I can spend hours refining the tiniest UI details, because I truly believe that **details make the design** ✨  
+A full-stack web developer who loves creating modern, high-quality web applications  
+that blend functionality with beautiful, user-focused design.  
 
 ---
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-eltelb) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohamedeltelp2017@gmail.com) 
+
+---
 
 # 💻 Tech Stack:
 
