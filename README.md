@@ -1,8 +1,14 @@
 ## Hi there 👋
 
-# 💫 About Me:
-🔭 I’m currently working on:<br>Building modern, full-stack web applications with stunning UI/UX — including projects like Trinity Offline Activation and Do3a2 🌐<br><br>👯 I’m looking to collaborate on:<br>Creative web projects, especially those involving frontend frameworks (React, Angular) or backend systems (Node.js, PHP, Laravel).<br><br>🤝 I’m looking for help with:<br>Integrating APIs, performance optimization, and advanced backend architecture.<br><br>🌱 I’m currently learning:<br>Next.js, TypeScript, and advanced database management with Prisma & MySQL.<br><br>💬 Ask me about:<br>Frontend design, backend logic, UI/UX design, or any cool web app idea you want to bring to life 🚀<br><br>⚡ Fun fact:<br>I can spend hours perfecting a single UI element — details make the design ✨
+## 💫 About Me
 
+I’m a passionate full-stack web developer focused on building modern, high-quality applications that combine powerful backend logic with stunning UI/UX design.  
+Currently, I’m working on projects like **Trinity Offline Activation** and **Do3a2**, both reflecting my dedication to creating seamless digital experiences with elegant interfaces and efficient systems.  
+I enjoy working with technologies like **React**, **Angular**, **Node.js**, **PHP**, and **Laravel**, and I’m constantly learning new tools such as **Next.js**, **TypeScript**, and **Prisma** to enhance my development stack.  
+I’m always open to collaborating on creative web projects, integrating APIs, optimizing performance, or designing scalable backend architectures.  
+Beyond coding, I have a deep passion for visual perfection — I can spend hours refining the tiniest UI details, because I truly believe that **details make the design** ✨  
+
+---
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-eltelb) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohamedeltelp2017@gmail.com) 
@@ -53,8 +59,4 @@
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/tlbstation)
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/MohamedEltelb)
 [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/tlbstation)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=Mohamed-Eltelb&icon=0&color=0)](https://visitcount.itsvg.in)
 
