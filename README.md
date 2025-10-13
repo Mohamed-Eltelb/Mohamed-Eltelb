@@ -6,7 +6,7 @@
 <img align="right" width="300" src="https://github.com/user-attachments/assets/7a982847-9518-42a3-a37e-6cf22e998dbc" alt="me">
 
 Hi there 👋  
-<br><br>
+<br>
 I’m **Mohamed**, a **21-year-old full-stack web developer** with over **4 years of hands-on experience** in building modern, high-performance web applications.  
 <br>
 I specialize in creating **beautiful, user-focused interfaces** that seamlessly connect with robust backend systems. My passion lies in combining functionality and design — crafting experiences that not only work perfectly but also *feel right*.  
