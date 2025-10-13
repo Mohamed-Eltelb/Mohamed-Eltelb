@@ -73,7 +73,7 @@ Whether it’s frontend creativity or backend architecture, I love bringing idea
   <img src="https://github-readme-stats.vercel.app/api?username=Mohamed-Eltelb&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" alt="stats graph" height="150em" />&nbsp;
   <img src="https://nirzak-streak-stats.vercel.app/?user=Mohamed-Eltelb&theme=dark&hide_border=false" alt="GitHub Streak Stats" height="150em" /><br/>
     </p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Eltelb&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages"/><br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Eltelb&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages" height="150em" /><br/>
   
 ![snake](https://github.com/user-attachments/assets/00d5d283-0d2a-44a7-bd47-90c96de7bd0b)
 
