@@ -3,22 +3,16 @@
 
 ## 💫 About Me
 
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      
-  <h2>💫 About Me</h2>
-      <p>
-        A full-stack web developer who loves creating modern, high-quality web applications  
-        that blend functionality with beautiful, user-focused design.  
-      </p>
-      
- </td>
-  <td width="40%" align="center">
-      <img width="300" alt="me" src="https://github.com/user-attachments/assets/7a982847-9518-42a3-a37e-6cf22e998dbc" />
-    </td>
-  </tr>
-</table>
+<div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+  <div style="flex: 1; min-width: 250px;">
+    <p>
+      A full-stack web developer who loves creating modern, high-quality web applications  
+      that blend functionality with beautiful, user-focused design.
+    </p>
+  </div>
+  <img src="https://github.com/user-attachments/assets/7a982847-9518-42a3-a37e-6cf22e998dbc" alt="me" width="300" height="300" style="border-radius: 10px; margin-left: 20px;">
+</div>
+
 
 
 ---
