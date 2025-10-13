@@ -70,8 +70,8 @@ Whether it’s frontend creativity or backend architecture, I love bringing idea
 
 <div align="center">
     <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mohamed-Eltelb&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" alt="stats graph" height="180em" />&nbsp;
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Mohamed-Eltelb&theme=dark&hide_border=false" alt="GitHub Streak Stats" height="180em" /><br/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Mohamed-Eltelb&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" alt="stats graph" height="150em" />&nbsp;
+  <img src="https://nirzak-streak-stats.vercel.app/?user=Mohamed-Eltelb&theme=dark&hide_border=false" alt="GitHub Streak Stats" height="150em" /><br/>
     </p>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Eltelb&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages"/><br/>
   
