@@ -1,8 +1,12 @@
+
+
 # 👋 Hi there, I'm Mohamed Eltelb  
 <img width="1584" height="396" alt="mohamed_eltelb" src="https://github.com/user-attachments/assets/c727d575-66b7-4882-b1c4-7a9db5271627" />
 
 ## 💫 About Me
-
+<div>
+  <img style="width:100%;" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
+</div>
 <img align="right" width="300" src="https://github.com/user-attachments/assets/7a982847-9518-42a3-a37e-6cf22e998dbc" alt="me">
 
 Hi there 👋  
@@ -61,12 +65,27 @@ Whether it’s frontend creativity or backend architecture, I love bringing idea
 ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
 
 ---
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Mohamed-Eltelb&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Mohamed-Eltelb&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Eltelb&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+
+# 📊 GitHub Stats
+
+<div align="center">
+
+  <!-- Visitor Badge -->
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Mohamed-Eltelb.Mohamed-Eltelb" alt="Visitor Count"/><br/>
+
+  <!-- Main Stats -->
+  <img src="https://github-readme-stats.vercel.app/api?username=Mohamed-Eltelb&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" alt="stats graph" /><br/><br/>
+
+  <!-- Streak Stats -->
+  <img src="https://nirzak-streak-stats.vercel.app/?user=Mohamed-Eltelb&theme=dark&hide_border=false" alt="GitHub Streak Stats"/><br/><br/>
+
+  <!-- Top Languages -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Eltelb&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages"/>
+
+</div>
 
 ---
+
 ## 💰 Support My Work
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/tlbstation)
