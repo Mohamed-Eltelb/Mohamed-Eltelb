@@ -69,21 +69,19 @@ Whether it’s frontend creativity or backend architecture, I love bringing idea
 # 📊 GitHub Stats
 
 <div align="center">
-
-  <!-- Visitor Badge -->
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Mohamed-Eltelb.Mohamed-Eltelb" alt="Visitor Count"/><br/>
-
-  <!-- Main Stats -->
   
   <img src="https://github-readme-stats.vercel.app/api?username=Mohamed-Eltelb&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" alt="stats graph" height="180em" />
 
   <!-- Streak Stats -->
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Mohamed-Eltelb&theme=dark&hide_border=false" alt="GitHub Streak Stats" height="180em"/>
+  <img src="https://nirzak-streak-stats.vercel.app/?user=Mohamed-Eltelb&theme=dark&hide_border=false" alt="GitHub Streak Stats" height="180em"/><br/>
 
   <!-- Top Languages -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Eltelb&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Eltelb&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages"/><br/>
+  
+![snake](https://github.com/user-attachments/assets/00d5d283-0d2a-44a7-bd47-90c96de7bd0b)
 
 </div>
+
 
 ---
 
@@ -92,4 +90,6 @@ Whether it’s frontend creativity or backend architecture, I love bringing idea
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/tlbstation)
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/MohamedEltelb)
 [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/tlbstation)
+
+ <img src="https://visitor-badge.laobi.icu/badge?page_id=Mohamed-Eltelb.Mohamed-Eltelb" alt="Visitor Count"/><br/>
 
