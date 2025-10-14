@@ -1,9 +1,10 @@
 
 
-# 👋 Hi there, I'm Mohamed Eltelb  
+# <picture><img src = "https://github.com/Mohamed-Eltelb/Mohamed-Eltelb/blob/main/resources/wave.gif?raw=true" width = 38px></picture> Hi there, I'm Mohamed Eltelb  
+
 <img width="1584" height="396" alt="mohamed_eltelb" src="https://github.com/user-attachments/assets/c727d575-66b7-4882-b1c4-7a9db5271627" />
 
-## 💫 About Me
+## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 38px></picture> About Me
 <div>
   <img style="width:100%;" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
 </div>
@@ -22,7 +23,7 @@ Whether it’s frontend creativity or backend architecture, I love bringing idea
 
 ---
 
-## 🌐 Connect With Me:
+## <picture><img src = "https://github.com/Mohamed-Eltelb/Mohamed-Eltelb/blob/main/resources/handshake.gif?raw=true" width = 50px></picture> Connect With Me:
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](http://mohamed-eltelb.site/)
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@TLBSTATION)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-eltelb)
@@ -30,7 +31,7 @@ Whether it’s frontend creativity or backend architecture, I love bringing idea
 
 ---
 
-# 💻 Tech Stack:
+# <picture><img src = "https://github.com/Mohamed-Eltelb/Mohamed-Eltelb/blob/main/resources/code..gif?raw=true" width = 38px></picture> Tech Stack:
 
 **Frontend:**  
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
@@ -66,7 +67,7 @@ Whether it’s frontend creativity or backend architecture, I love bringing idea
 
 ---
 
-# 📊 GitHub Stats
+# <picture><img src = "https://github.com/Mohamed-Eltelb/Mohamed-Eltelb/blob/main/resources/chart.gif?raw=true" width = 50px></picture> GitHub Stats
 
 <div align="center">
     <p align="center">
