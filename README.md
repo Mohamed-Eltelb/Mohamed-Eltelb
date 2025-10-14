@@ -31,7 +31,7 @@ Whether it’s frontend creativity or backend architecture, I love bringing idea
 
 ---
 
-# <picture><img src = "https://github.com/Mohamed-Eltelb/Mohamed-Eltelb/blob/main/resources/code..gif?raw=true" width = 38px></picture> Tech Stack:
+# <picture><img src = "https://github.com/Mohamed-Eltelb/Mohamed-Eltelb/blob/main/resources/code.gif?raw=true" width = 38px></picture> Tech Stack:
 
 **Frontend:**  
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
